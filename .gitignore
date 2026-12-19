@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+diabetic_data.csv
+IDS_mapping.csv
+dataset_diabetes/
+*.zip
+results/*.pkl
+SML_Project.py
